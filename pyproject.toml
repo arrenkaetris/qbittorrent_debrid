@@ -39,7 +39,8 @@ dev = [
 qbx = "qbx.cli:main"
 
 [project.urls]
-Homepage = "https://example.invalid/qbx"
+Homepage = "https://arrenkaetris.github.io/qbittorrent_debrid/"
+Repository = "https://github.com/arrenkaetris/qbittorrent_debrid"
 
 [tool.hatch.build.targets.wheel]
 packages = ["qbx"]
